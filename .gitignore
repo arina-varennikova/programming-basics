@@ -1,0 +1,17 @@
+# Служебные файлы macOS
+.DS_Store
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
+
+# Локальные виртуальные окружения
+.venv/
+jupyter-clean/
+
+# Временные файлы
+*.tmp
+*.log
